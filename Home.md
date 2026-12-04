@@ -17,5 +17,6 @@ TL挂机助手的使用说明。安装链接和功能概览见[仓库首页](htt
 | 背包仓库存取与筛选、评分显示、商会排序、工坊放料 | [[便利性]] |
 | 状态、统计、日志、更新提醒、按角色存配置、断线恢复、配置导入导出、伪装 | [[概览与系统]] |
 | 收集战斗数据的独立脚本 | [[战斗数据记录器]] |
+| 不开浏览器、在终端里挂机和手动玩（多账号、VPS） | [[命令行版]] |
 
 每个版本的更新内容见 [Releases](https://github.com/YatsukiRenka/tl-idle-helper/releases)。有功能需求或 bug 反馈，请提 [issue](https://github.com/YatsukiRenka/tl-idle-helper/issues)。
